@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.14.0](https://github.com/jakuzure/werwolf-clj/compare/v0.13.0...v0.14.0) (2026-12-14)
+
+
+### Features
+
+* say when the table waits on the Spielleiter ([a6680e4](https://github.com/jakuzure/werwolf-clj/commit/a6680e4acc21fed45f1d1ca0b1a7b3e247b3f712))
+* show what it takes to condemn somebody ([a398f23](https://github.com/jakuzure/werwolf-clj/commit/a398f23685d73a6d0c6305049ab7174a6bf780e8))
+
+
+### Bug Fixes
+
+* **client:** count unread chat by time, not by length ([30548cd](https://github.com/jakuzure/werwolf-clj/commit/30548cd1c6adb3f12e3398226bee3841c5765686))
+* **client:** keep the stage and the ballot in view on a phone ([bceab47](https://github.com/jakuzure/werwolf-clj/commit/bceab47b1a0f6dd70a0fef27d1e2f015dee1ff94))
+* **client:** let the chat follow new messages ([ae01789](https://github.com/jakuzure/werwolf-clj/commit/ae01789bac240289355f9c0b8a6d7c8c1fd8b6cf))
+* **client:** say when the sound waits for a tap ([6490abf](https://github.com/jakuzure/werwolf-clj/commit/6490abfcf587cfedbea93b0f30398fb327ef9154))
+* **engine:** count a card turned over in setup as revealed ([122947e](https://github.com/jakuzure/werwolf-clj/commit/122947e35df244c78de0f3b38ce801075b14d604))
+* **engine:** never hand a rematch seat to a number already issued ([7c802bc](https://github.com/jakuzure/werwolf-clj/commit/7c802bcb554570aac3910b0dd21621697ca1474e))
+* **engine:** spare the Seherin a look at her own lover ([edddd77](https://github.com/jakuzure/werwolf-clj/commit/edddd77622f50ee343ed9217c786c939cb327e90))
+* notice a dead connection and reconnect at once ([7b790a9](https://github.com/jakuzure/werwolf-clj/commit/7b790a9a6cdb8080597d2c8e8b7a9176dae659c4))
+* **server:** boot past a game that fails to load ([5837f99](https://github.com/jakuzure/werwolf-clj/commit/5837f997f8efafc32afbbbfdef96a96c107c0415))
+* **server:** let a table resume a game it paused for the night ([807f3e7](https://github.com/jakuzure/werwolf-clj/commit/807f3e73e553075446461498eb667fdeb324e826))
+* take one step for one tap on the Spielleiter's button ([6ee03e0](https://github.com/jakuzure/werwolf-clj/commit/6ee03e0fff8986193faa1de98f9583e94e3fe144))
+* tell the Hexe whom she poisoned and let her be done ([9c58b0e](https://github.com/jakuzure/werwolf-clj/commit/9c58b0e27ad48c561f91127c38990687330283c9))
+
 ## [0.13.0](https://github.com/jakuzure/werwolf-clj/compare/v0.12.0...v0.13.0) (2026-11-16)
 
 
