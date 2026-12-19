@@ -93,29 +93,29 @@
       "hash": "sha256-LVp6g6ymqHa1ZOMHYD0CRaNxZ4osT0xoEH7dC5sLv7s="
     },
     {
-      "mvn-path": "ch/qos/logback/logback-classic/1.6.8/logback-classic-1.6.8.jar",
+      "mvn-path": "ch/qos/logback/logback-classic/1.6.10/logback-classic-1.6.10.jar",
       "mvn-repo": "https://repo1.maven.org/maven2/",
-      "hash": "sha256-P7Yjo90gvMAHkGFhZaDVO0Czp0B9eOVtmFrTp70dLvA="
+      "hash": "sha256-Uuplq+tb2rJbtzzGHCPT/rQ+oH38XkYkz7W10aNcvZc="
     },
     {
-      "mvn-path": "ch/qos/logback/logback-classic/1.6.8/logback-classic-1.6.8.pom",
+      "mvn-path": "ch/qos/logback/logback-classic/1.6.10/logback-classic-1.6.10.pom",
       "mvn-repo": "https://repo1.maven.org/maven2/",
-      "hash": "sha256-kjEQB5Hown8WkEQmPmfEgrjnuogWMXmojlu8MKf847E="
+      "hash": "sha256-hIHXNzVLKtHasvZ9LmXnNP5kxsXPhK/yxyoU5dC5b9g="
     },
     {
-      "mvn-path": "ch/qos/logback/logback-core/1.6.8/logback-core-1.6.8.jar",
+      "mvn-path": "ch/qos/logback/logback-core/1.6.10/logback-core-1.6.10.jar",
       "mvn-repo": "https://repo1.maven.org/maven2/",
-      "hash": "sha256-3FmnMsP8tguaXfAcRZpwX8z32+O0hYJnJl/8cnBmhfo="
+      "hash": "sha256-lmDk49YuDxBiTB4O1EGHDTr2VqleKmmt9qlu4BEVGVc="
     },
     {
-      "mvn-path": "ch/qos/logback/logback-core/1.6.8/logback-core-1.6.8.pom",
+      "mvn-path": "ch/qos/logback/logback-core/1.6.10/logback-core-1.6.10.pom",
       "mvn-repo": "https://repo1.maven.org/maven2/",
-      "hash": "sha256-r+vpSYb9GVhYst4lMDwpaqp5maJIll8fh45AFJfTu90="
+      "hash": "sha256-qTT9wR9+aURZae5gGXF3bq9HU3ORiCeAv4o7bz0MQGE="
     },
     {
-      "mvn-path": "ch/qos/logback/logback-parent/1.6.8/logback-parent-1.6.8.pom",
+      "mvn-path": "ch/qos/logback/logback-parent/1.6.10/logback-parent-1.6.10.pom",
       "mvn-repo": "https://repo1.maven.org/maven2/",
-      "hash": "sha256-HKtphCHbcBJ/f0Nm44/wv9DHOV2K4Ip4KikaUWGlMtI="
+      "hash": "sha256-0agOEn+y5FOfZAvCosO4L73OCbuO114PLNP506Mzgrs="
     },
     {
       "mvn-path": "cheshire/cheshire/5.13.0/cheshire-5.13.0.jar",
