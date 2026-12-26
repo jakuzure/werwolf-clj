@@ -2223,14 +2223,14 @@
       "hash": "sha256-F+iii6ZBWeGqI7lm1AlejvFgsxyV+tUILX6gxQk7woM="
     },
     {
-      "mvn-path": "thheller/shadow-cljs/3.6.0/shadow-cljs-3.6.0.jar",
+      "mvn-path": "thheller/shadow-cljs/3.7.1/shadow-cljs-3.7.1.jar",
       "mvn-repo": "https://repo.clojars.org/",
-      "hash": "sha256-+01iCR2Kys2g6GmZCmB9iIryhlYgpREclCL24R4QgYA="
+      "hash": "sha256-mafTtIb26AnK60ipmPkEFpAYzXGMQCo+zJtmEewRcjs="
     },
     {
-      "mvn-path": "thheller/shadow-cljs/3.6.0/shadow-cljs-3.6.0.pom",
+      "mvn-path": "thheller/shadow-cljs/3.7.1/shadow-cljs-3.7.1.pom",
       "mvn-repo": "https://repo.clojars.org/",
-      "hash": "sha256-anQON2+ZjpLA+OcrvpEvbUhaMR3KHWK4QuhOVQ4nGzM="
+      "hash": "sha256-OLxUBwIAWMohgDuziCp/tK/mKKRouS/U6Vf+u70ijvc="
     },
     {
       "mvn-path": "thheller/shadow-cljsjs/0.0.22/shadow-cljsjs-0.0.22.jar",
